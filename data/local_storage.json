@@ -1,0 +1,63 @@
+[
+  {
+    "type": "expense",
+    "amount": 2000,
+    "category": "Food",
+    "description": "",
+    "date": "2026-04-07",
+    "_id": "local_1775588741850_020jk9kpl",
+    "createdAt": "2026-04-07T19:05:41.850Z",
+    "isLocal": true
+  },
+  {
+    "type": "income",
+    "amount": 34567,
+    "category": "Salary",
+    "description": "",
+    "date": "2026-04-07",
+    "_id": "local_1775589861272_z61ct9ii1",
+    "createdAt": "2026-04-07T19:24:21.272Z",
+    "isLocal": true
+  },
+  {
+    "type": "income",
+    "amount": "1000000",
+    "category": "Salary",
+    "description": "",
+    "date": "2026-04-08",
+    "_id": "local_1775647622462_r5f3hizsy",
+    "createdAt": "2026-04-08T11:27:02.462Z",
+    "isLocal": true,
+    "updatedAt": "2026-04-08T11:29:02.800Z"
+  },
+  {
+    "type": "income",
+    "amount": 4567,
+    "category": "Salary",
+    "description": "",
+    "date": "2026-04-09",
+    "_id": "local_1775716476694_7jabvktl0",
+    "createdAt": "2026-04-09T06:34:36.694Z",
+    "isLocal": true
+  },
+  {
+    "type": "income",
+    "amount": 999,
+    "category": "Salary",
+    "description": "",
+    "date": "2026-04-09",
+    "_id": "local_1775716711825_s38v24wo2",
+    "createdAt": "2026-04-09T06:38:31.825Z",
+    "isLocal": true
+  },
+  {
+    "type": "income",
+    "amount": 123456,
+    "category": "Salary",
+    "description": "",
+    "date": "2026-04-09",
+    "_id": "local_1775716984417_ay5vs16ux",
+    "createdAt": "2026-04-09T06:43:04.417Z",
+    "isLocal": true
+  }
+]

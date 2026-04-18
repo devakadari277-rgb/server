@@ -1,0 +1,21 @@
+[
+  {
+    "_id": "goal_1775635653425",
+    "name": "20000",
+    "target_amount": 4,
+    "current_amount": -13,
+    "deadline": "2026-10-08",
+    "notes": "",
+    "user": "000000000000000000000001",
+    "createdAt": "2026-04-08T08:07:33.425Z"
+  },
+  {
+    "_id": "goal_1775647689241",
+    "name": "house",
+    "target_amount": 199998,
+    "current_amount": 200,
+    "deadline": "2026-10-08",
+    "user": "000000000000000000000001",
+    "createdAt": "2026-04-08T11:28:09.241Z"
+  }
+]
